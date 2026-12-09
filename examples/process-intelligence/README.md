@@ -1,0 +1,3 @@
+# Synthetic event-log demonstration
+
+Run `python analyze.py` from this directory (Python 3; no third-party packages). The CSV contains 12 invented invoice exception cases and 68 events, all completed. Output is in [expected-output.txt](expected-output.txt). It demonstrates sequence frequencies, directly-follows counts, median/P90 elapsed hours and a repeat-investigation indicator. It is not a full process mining engine, process discovery algorithm, conformance tool or representative sample. No active handling time is captured. See the [worked example](../../case-studies/06-invoice-process-intelligence.md).

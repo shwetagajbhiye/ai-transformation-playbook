@@ -1,0 +1,13 @@
+Cases: 12; events: 68; completed: 12
+Median elapsed hours: 48; P90 nearest rank: 72
+Repeated investigation: 4/12
+Variants:
+8: Exception opened -> Classified -> Investigated -> Authorized review -> Closed
+4: Exception opened -> Classified -> Investigated -> Clarification requested -> Investigated -> Authorized review -> Closed
+Directly follows:
+Exception opened -> Classified: 12
+Classified -> Investigated: 12
+Investigated -> Authorized review: 12
+Authorized review -> Closed: 12
+Investigated -> Clarification requested: 4
+Clarification requested -> Investigated: 4
